@@ -1,5 +1,5 @@
 ---
-name: "new-requirement"
+name: new-requirement
 description: 这是一个用于处理需求的skill，不论是新增需求，还是变更需求。结构化的需求→方案→确认→实现流程。先出设计再写代码，确保方案经确认后才动手。当用户想要：做个方案、做个设计、设计一下、规划一下、优化一下、想加个功能、帮我实现xxx、怎么做xxx、加个新功能、新增xxx、改进xxx、需求分析、出个方案，或提到 /new-requirement 时使用。
 ---
 

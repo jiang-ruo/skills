@@ -1,5 +1,5 @@
 ---
-name: "project-summary"
+name: project-summary
 description: 生成项目状态快照（架构、模块、决策、约定），供下一个会话接手。注意：这是总结项目本身的状态，不是总结对话内容。当用户说：总结、总结一下、项目总结、当前状态、写到总结里、帮我总结项目、生成总结、做个总结、保存状态、记录当前状态，或提到 /project-summary 时使用。
 argument-hint: "下一个会话将用于什么？"
 ---
