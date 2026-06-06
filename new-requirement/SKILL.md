@@ -78,4 +78,3 @@ description: 这是一个用于处理需求的skill，不论是新增需求，�
 ### 实现阶段输出
 - 按照方案实现的代码
 - 测试结果
-- 如有更新，调用project-summary skill更新项目状态
